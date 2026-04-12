@@ -3,7 +3,7 @@ import { Icard } from "./models/card.model";
 
 let numberOfCards = 20; 
 let totalPairs = numberOfCards / 2; 
-let tempNumbers: string[] = []; 
+let randomIds: string[] = []; 
 let cardsHtmlContent = ""; 
 
 let prepare: Iprepare = {
@@ -30,9 +30,9 @@ let getRandomInt = (min: number, max: number): number => {
 
   do {
     result = Math.floor(Math.random() * (max - min + 1)) + min; 
-  } while (tempNumbers.find((no) => no === result.toString()) !== undefined); 
+  } while (randomIds.find((no) => no === result.toString()) !== undefined); 
 
-  tempNumbers.push(result.toString());
+  randomIds.push(result.toString());
   return result;
 };
 

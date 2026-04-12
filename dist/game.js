@@ -1,6 +1,6 @@
 let numberOfCards = 20;
 let totalPairs = numberOfCards / 2;
-let tempNumbers = [];
+let randomIds = [];
 let cardsHtmlContent = "";
 let prepare = {
     cards: [],
@@ -23,8 +23,8 @@ let getRandomInt = (min, max) => {
     max = Math.floor(max);
     do {
         result = Math.floor(Math.random() * (max - min + 1)) + min;
-    } while (tempNumbers.find((no) => no === result.toString()) !== undefined);
-    tempNumbers.push(result.toString());
+    } while (randomIds.find((no) => no === result.toString()) !== undefined);
+    randomIds.push(result.toString());
     return result;
 };
 let stopAudio = (audio) => {
